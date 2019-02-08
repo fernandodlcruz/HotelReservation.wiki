@@ -1,1 +1,1 @@
-API that will be delivered to hotels
+API that will be used by hotels to expose their rooms for booking
