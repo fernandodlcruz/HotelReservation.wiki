@@ -1,4 +1,5 @@
 ![](https://github.com/fernandodlcruz/HotelReservation/blob/Documentation-data/uc1-rev02.png?raw=true)
+![](https://github.com/fernandodlcruz/HotelReservation/blob/Documentation-data/Untitled%20Diagram.jpg?raw=true)
 
 ![](https://github.com/fernandodlcruz/HotelReservation/blob/Documentation-data/uc2-1.png?raw=true)
 ![](https://github.com/fernandodlcruz/HotelReservation/blob/Documentation-data/uc2-2.png?raw=true)
