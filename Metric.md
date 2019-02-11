@@ -1,4 +1,3 @@
-## Metric
 We will use the Velocity metric as defined by Atlassian. That is, we define our Velocity to be the hours of work (or story points) completed per sprint.
 
 Reference: https://www.atlassian.com/agile/project-management/metrics
