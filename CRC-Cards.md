@@ -1,1 +1,1 @@
-![](HotelReservation/Screen Shot 2019-02-10 at 8.50.47 PM.png)
+![](https://github.com/fernandodlcruz/HotelReservation/blob/Documentation-data/Screen%20Shot%202019-02-10%20at%208.50.47%20PM.png?raw=true)
