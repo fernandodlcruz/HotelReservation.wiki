@@ -1,7 +1,7 @@
 **USE CASE 01:**
 
 ![](https://github.com/fernandodlcruz/HotelReservation/blob/Documentation-data/uc1-rev02.png?raw=true)
-![](https://github.com/fernandodlcruz/HotelReservation/blob/Documentation-data/Untitled%20Diagram.jpg?raw=true)
+![](https://github.com/fernandodlcruz/HotelReservation/blob/Documentation-data/uc1%20diagram.png?raw=true)
 
 
 
