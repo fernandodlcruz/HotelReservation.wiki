@@ -1,6 +1,9 @@
 **URL:** 
 http://localhost:8080/HotelReservation/listrooms
 
+**Method:**
+POST
+
 **Header:** 
 _Content-Type:_ application/json
 
