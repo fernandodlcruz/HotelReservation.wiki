@@ -1,4 +1,8 @@
 **Script for MySql database creation**
+CREATE DATABASE eunoc863_hotelreservation;
+
+USE eunoc863_hotelreservation;
+
 CREATE TABLE VENDOR (
 VendorID INT NOT NULL AUTO_INCREMENT,
 Name VARCHAR(50) NOT NULL,
