@@ -14,9 +14,9 @@ INSERT INTO ROOM(RoomNumber, Capacity,Price,Description)
 
 **Vendor Data:**
 INSERT INTO VENDOR (Name, VendorToken)
-	VALUES('Trivago', 'trivagoToken');
+	VALUES('Trivago', 'ZmxleGl0aWRlbW86Mjk3ZTI1ZTktMDQ1Mi00ZGI2LWIyZjgtMWJlMjQ5N2FlNmQ2');
 INSERT INTO VENDOR (Name, VendorToken)
-	VALUES('Booking', 'bookingToken');
+	VALUES('Booking', 'c85c2e490756512a23eed1e8c13f2af9f999538affd30c2ee67a77f23ee08f4a');
 
 **Customer Data:**
 INSERT INTO CUSTOMER (FirstName, LastName, Email, Phone, VendorID)
