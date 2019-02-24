@@ -12,8 +12,10 @@
 
 ***
 3      UC004 - Notify hotel       5
+       UC009 - Customer Sign Up   5
 
        UC008 - Maintain rooms     6
+       UC010 - Customer Login     6
 
 ***
 4      UC003 - Review reservation 7
