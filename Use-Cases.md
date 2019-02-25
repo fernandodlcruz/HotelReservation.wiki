@@ -5,9 +5,10 @@
 
 
 
-# **USE CASE 02:**
+# **USE CASES 02 TO 05:**
 
-![](https://github.com/fernandodlcruz/HotelReservation/blob/Documentation-data/uc2-1.png?raw=true)
-![](https://github.com/fernandodlcruz/HotelReservation/blob/Documentation-data/uc2-2.png?raw=true)
-![](https://github.com/fernandodlcruz/HotelReservation/blob/Documentation-data/uc3-3.png?raw=true)
-![](https://github.com/fernandodlcruz/HotelReservation/blob/Documentation-data/Untitled%20Diagram.png?raw=true)
+![](https://github.com/fernandodlcruz/HotelReservation/blob/Documentation-data/UC02R3.png?raw=true)
+![](https://github.com/fernandodlcruz/HotelReservation/blob/Documentation-data/UC03R3.png?raw=true)
+![](https://github.com/fernandodlcruz/HotelReservation/blob/Documentation-data/UC04R3.png?raw=true)
+![](https://github.com/fernandodlcruz/HotelReservation/blob/Documentation-data/UC05R3.png?raw=true)
+![](https://github.com/fernandodlcruz/HotelReservation/blob/Documentation-data/Use%20Case%20Diagrams%20R02.png?raw=true)
